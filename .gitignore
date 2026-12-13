@@ -1,0 +1,9 @@
+/data/
+/cache/
+/output/
+/catboost_info/
+/.venv/
+*.csv
+*.csv.gz
+__pycache__/
+.ipynb_checkpoints/
